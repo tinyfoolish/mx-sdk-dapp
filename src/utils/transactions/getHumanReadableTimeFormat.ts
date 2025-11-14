@@ -7,7 +7,7 @@ export interface GetHumanReadableTimeFormatType {
 
 /**
  * @param value - UNIX timestamp
- * */
+ */
 export function getHumanReadableTimeFormat({
   value,
   noSeconds,
